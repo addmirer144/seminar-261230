@@ -44,14 +44,11 @@ em{font-style:normal;color:var(--acc)}p{font-size:34px;line-height:1.45;font-wei
 <section class=pg data-a=5 data-m=0><h1 class=v style="font-size:48px">하나님의 말씀이 <em>점점 왕성하여</em><br>예루살렘에 있는 제자의 수가 더 심히 많아지고<br><em>허다한 제사장의 무리도</em> 이 도에 복종하니라</h1><p>사도행전 6장 7절</p></section>
 <section class=pg data-a=5 data-m=0><p class=bub>잘 지내시지요?</p><p class=bub style="margin-left:110px;margin-top:22px;display:table">생각나서 전화드렸습니다</p></section>
 <section class=pg data-a=5 data-m=0><h1 style="font-size:104px;line-height:1.14">한 사람도<br><em>빠지지</em> 않도록</h1><p>주님이 우리를 부르셨습니다</p></section>
-<section class=pg data-a=5 data-m=0><p style="margin:0">결단찬송</p><h1 style="font-size:104px;line-height:1.16;margin-top:6px">함께<br><em>지어져</em> 가네</h1></section>
-<section class=pg data-a=5 data-m=0><h1 style="margin-bottom:14px">함께 드리는 기도</h1><div class="three fix"><p class=row><b>한 사람</b>안 보이는 그분을 위하여</p><p class=row><b>제직</b>성령과 지혜로 섬기도록</p><p class=row><b>교회</b>함께 지어져 가도록</p></div></section>
-<section class=pg data-a=5 data-m=0><h1 style="font-size:46px"><em>주기도문</em></h1><p class=v style="font-size:37px;line-height:1.52;margin-top:10px">하늘에 계신 우리 아버지여, 이름이 거룩히 여김을 받으시오며,<br>나라가 임하시오며, 뜻이 하늘에서 이루어진 것 같이<br>땅에서도 이루어지이다.<br>오늘 우리에게 일용할 양식을 주시옵고,<br>우리가 우리에게 죄 지은 자를 사하여 준 것 같이<br>우리 죄를 사하여 주시옵고,<br>우리를 시험에 들게 하지 마시옵고, 다만 악에서 구하시옵소서.<br>나라와 권세와 영광이 아버지께 영원히 있사옵나이다. 아멘.</p></section>
 <div id=tb><span>놓칠 수 있습니다</span><span>지키려고 바꿉니다</span><span>돌봄은 사람이</span><span>사람을 세웁니다</span></div></main><script>const cv=document.querySelector('canvas'),g=cv.getContext('2d'),P=[...document.querySelectorAll('.pg')],RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let INK='#17181c';const PAPER='#f8f9fa',ACC='#ad441a',ACD='#ad441a',TOP='#e08a5b',rad=Math.PI/180;
 // 세계: 밥상 x0~11.5 | 무리 x30~ | 일곱 사람 x60~ | 나누어 드는 짐 x90~ | 두 사람 x120 | 홀로 선 사람 x150
 const sx=i=>1+i*1.9;
-const base=()=>{const o={yaw:20,pit:24,s:50,x:5.7,y:1.5,z:1,X:700,Y:480,tb:0,e:0,L:0,xd:0,cn:0,bl:0,hd:0,ck:0,cm:0,cf:0,ln:0,nm:0,js:0,pa:0,pf:0,lo:0,lb:0,lv:0,ps:2,dim:1};
+const base=()=>{const o={yaw:20,pit:24,s:50,x:5.7,y:1.5,z:1,X:700,Y:480,tb:0,e:0,L:0,xd:0,cn:0,hd:0,ck:0,cm:0,cf:0,ln:0,nm:0,js:0,pa:0,pf:0,lo:0,lb:0,lv:0,ps:2,dim:1};
  for(let i=0;i<7;i++){o['p'+i]=0;o['k'+i]=0;o['r'+i]=0;o['q'+i]=0}return o};
 const all=(o,k,a,b,v)=>{for(let i=a;i<b;i++)o[k+i]=v};
 const T=o=>{o.tb=1;for(let i=0;i<6;i++)o['p'+i]=i==4?0:1};
@@ -76,10 +73,7 @@ const SC=[(o,n)=>{T(o);o.e=1;at(o,5.7,50,880,500,22,24)},
 (o,n)=>{T(o);o.e=n?0:1;o.L=n;o.k4=1;o.xd=1;at(o,6.2,60,800,505,18,20)},
 (o,n)=>{o.cn=106;o.cf=1;o.ck=1;at(o,35.6,36,760,548,22,28)},
 (o,n)=>{o.lo=1;o.lv=1;o.ps=2;at(o,150.9,118,860,590,18,14)},
-(o,n)=>{T(o);o.L=1;all(o,'k',0,6,1);o.xd=1;at(o,5.7,50,890,510,22,22)},
-(o,n)=>{o.bl=24;at(o,184.2,62,880,560,20,18)},
-(o,n)=>{o.dim=0},
-(o,n)=>{o.dim=0}];
+(o,n)=>{T(o);o.L=1;all(o,'k',0,6,1);o.xd=1;at(o,5.7,50,890,510,22,22)}];
 const LB={1:[[()=>[sx(4),2.7,2.2],[960,215],'빈자리',1,1]]};
 var raf;let S,A,B,t0=0,cur=0,st=0,K=1;const DUR=1400,ez=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
 const target=()=>{const o=base();SC[cur](o,1);return o};
@@ -155,8 +149,6 @@ function draw(now){
  if(near(150)&&S.lo>0){floor(136,166,-.6,3.8);const w=S.ps;
   if(w<1.6)[0,1,2].forEach(i=>{const x=143.5+i*1.5+w*9.4;al(Math.max(0,Math.min(1,(1.6-w)*2.5)),()=>paint(man(x,2.7,0,2.7,0,.55,1),1))});
   paint(man(150,1,0,2.6,1,0,1),1);if(S.lb>0)al(S.lb,()=>{box(150.9,152.1,.4,1.6,0,.7,1,0);bowl(151.45,1,.7,1)});if(S.lv>0)paint(man(150+1.7+(1-S.lv)*4,1.2,0,2.75,0,1-S.lv,1),S.lv)}
- // 7. 벽돌이 한 장씩 놓여 함께 지어져 간다
- if(near(184)&&S.bl>0){floor(178.6,190.6,-1.2,2.6);for(let r=0;r<4;r++)for(let c=5;c>=0;c--){const u=Math.max(0,Math.min(1,S.bl-(r*6+c)));if(u<=0)continue;const x=179.8+c*1.6+(r%2)*.5,z=r*.95+(1-u)*.9;al(u,()=>box(x,x+1.5,0,1.4,z,z+.88,1,(r*5+c*3)%4==1?0:1))}}
  (LB[cur]||[]).forEach(([w,to,tx,n,hot])=>{const a=S.e,p=pr(...w());g.globalAlpha=a;g.font='800 46px Pretendard';const m=g.measureText(tx).width,ex=Math.max(to[0],Math.min(to[0]+m,p[0]));g.strokeStyle=hot?ACC:INK;g.fillStyle=g.strokeStyle;g.lineWidth=2.5;g.beginPath();g.moveTo(p[0],p[1]);const ey=to[1]+16;g.lineTo(ex,ey);g.moveTo(to[0],ey);g.lineTo(to[0]+m,ey);g.stroke();g.beginPath();g.arc(p[0],p[1],6,0,7);g.fill();g.textAlign='left';g.textBaseline='alphabetic';g.fillText(tx,to[0],to[1]);g.globalAlpha=1})
 }
 let DP=1;const fit=()=>{K=Math.min(innerWidth/1280,innerHeight/720);DP=Math.min(2,devicePixelRatio||1);cv.width=innerWidth*DP;cv.height=innerHeight*DP;document.documentElement.style.setProperty('--k',K)};addEventListener('resize',fit);fit();
@@ -167,7 +159,7 @@ function sync(jump){P.forEach((p,i)=>{p.classList.toggle('in',i==cur);if(i==cur)
  paintNow();history.replaceState(null,'','#'+cur+'.'+st)}
 // 장면마다 한 가지만: 시작 상태 → 끝 상태(원래 화면). 시점은 움직이지 않는다
 const seq=(k,n)=>Object.fromEntries([...Array(n).keys()].map(i=>[k+i,0]));
-const MV={1:[{p4:1,e:0},1400],2:[{ps:.55},2200],3:[{ck:0},1200],4:[{hd:0},1800],6:[seq('q',7),900],7:[{js:0},1600],11:[{ln:0},1300],12:[{pf:0},1300],13:[{...seq('r',7),...seq('q',7)},1000],16:[{cm:0},2000],17:[{L:0,e:1},1900],18:[{cn:30},2000],19:[{lv:0},1700],20:[seq('k',6),900],21:[{bl:0},3000]};
+const MV={1:[{p4:1,e:0},1400],2:[{ps:.55},2200],3:[{ck:0},1200],4:[{hd:0},1800],6:[seq('q',7),900],7:[{js:0},1600],11:[{ln:0},1300],12:[{pf:0},1300],13:[{...seq('r',7),...seq('q',7)},1000],16:[{cm:0},2000],17:[{L:0,e:1},1900],18:[{cn:30},2000],19:[{lv:0},1700],20:[seq('k',6),900]};
 const frame=(ms)=>{const[a,d]=MV[cur],o=target();let end=true;for(const k in a){const u=Math.max(0,Math.min(1,(ms-dly(k)*1.4)/d));if(u<1)end=false;o[k]=a[k]+(o[k]-a[k])*ez(u)}S=o;draw(0);return end};
 const play=()=>{cancelAnimationFrame(raf);if(RM)return;
  P[cur].querySelectorAll('.row').forEach((e,i)=>e.animate([{opacity:0},{opacity:1}],{duration:600,delay:250+i*450,fill:'backwards',easing:'ease-out'}));
